@@ -1,1 +1,184 @@
-{"app":{"demo":"Demo store — all bottles and prices are examples, no real alcohol is sold.","name":"EMBER & OAK","tagline":"Small-batch whisky, poured slowly."},"bag":{"checkout":"Checkout (demo)","continueShopping":"Continue browsing","demoNote":"Demo checkout — no payment is taken and no order is really placed.","email":"Email","emailPlaceholder":"you@example.com","empty":"Your bag is empty.","emptyHint":"Choose a bottle below and add it to your bag.","invalidEmail":"Please enter a valid email address.","invalidName":"Please enter your name.","name":"Full name","namePlaceholder":"Your name","orderNumber":"Order number","orderPlaced":"Demo order placed!","orderThanks":"Thank you — this was a demo, so nothing is on its way. Your bag has been cleared.","placeOrder":"Place demo order","qty":"Qty","remove":"Remove","subtotal":"Subtotal","title":"Your bag"},"bottle1":{"age":"12 years","desc":"Honeyed Highland malt, soft spice and a long oak finish.","finish":"Long, warm oak with a touch of vanilla.","name":"Highland 12","nose":"Honey, dried apricot and light oak.","palate":"Toffee, cinnamon and baked apple.","region":"Highlands"},"bottle2":{"age":"10 years","desc":"Peated Islay malt — campfire smoke, sea salt and dark chocolate.","finish":"Smoky, salty and gently medicinal.","name":"Islay Smoke","nose":"Bonfire smoke, sea spray and iodine.","palate":"Peat smoke, dark chocolate and sea salt.","region":"Islay"},"bottle3":{"age":"15 years","desc":"Golden Speyside malt — orchard fruit, sherry sweetness and spice.","finish":"Sweet sherry, dried fruit and soft spice.","name":"Speyside Gold","nose":"Orchard fruit, sherry and honey.","palate":"Pear, raisin and warming spice.","region":"Speyside"},"bottles":{"addToBag":"Add to bag","added":"Added to bag","demoPrices":"Demo prices — examples only.","finish":"Finish","nose":"Nose","palate":"Palate","qty":"Quantity","selectHint":"Tap a bottle to see its tasting notes.","subtitle":"Three small-batch bottles. Tap one to open its tasting notes, choose a quantity and add it to your bag.","tastingTitle":"Tasting notes","title":"The bottles"},"footer":{"demoNote":"Adults only (18+) — demo store, no real alcohol is sold. Original rebuild from the reel frames; all bottles and prices are examples.","invalid":"Please enter a valid email address.","newsletter":"The Ember letter","newsletterText":"One letter a month: new bottles, tasting notes and pour rituals. No spam.","placeholder":"you@example.com","responsible":"Please drink responsibly. Never drink and drive.","rights":"Ember & Oak. All rights reserved.","subscribe":"Subscribe","success":"You are on the list — welcome to Ember & Oak!"},"hero":{"emptyBtn":"Empty the glass","eyebrow":"Scroll-pour · Single malt","fillBtn":"Fill the glass","hint":"Scroll it — it pours.","note":"A demo pour. No real whisky was harmed.","poured":"poured","scrollHint":"Keep scrolling","stage1":"The first drop","stage2":"Two fingers","stage3":"The sphere","stage4":"No hurry.","tagline":"One sphere. Two fingers. No hurry.","title1":"Pour it","title2":"with a scroll."},"nav":{"bag":"Bag","bottles":"Bottles","menu":"Menu","pour":"The Pour","ritual":"Ritual","tasting":"Tasting"},"ritual":{"step1Text":"Warm the glass in your hands and let the whisky breathe for a minute.","step1Title":"1 · Warm the glass","step2Text":"Add one clear ice sphere. It chills without drowning the dram.","step2Title":"2 · One sphere","step3Text":"Pour two fingers, nose it slowly, then sip — no hurry at all.","step3Title":"3 · Pour two fingers","subtitle":"Three unhurried steps, every time.","title":"How to pour"},"tasting":{"finishText":"What stays behind after the sip — oak, smoke or sweet sherry, long or short.","finishTitle":"Finish","noseText":"Hold the glass under your nose and breathe in. Honey, smoke or fruit will arrive first.","noseTitle":"Nose","palateText":"Take a small sip and let it coat your tongue. Sweetness, spice and smoke take turns.","palateTitle":"Palate","subtitle":"Every dram is read in three acts — before, during and after the sip.","title":"Reading a dram"},"ui":{"close":"Close"}}
+{
+  "nav": {
+    "links": [
+      "The list",
+      "Tastings",
+      "Bar"
+    ],
+    "cta": "Book a tasting",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "kicker": "A whisky bar · Zamalek",
+    "title": "One hundred and forty bottles, no cocktail menu.",
+    "line": "The Pour is a whisky bar with a list instead of a menu: 140 bottles, forty open at a time, poured by the 25 ml measure so you can taste six things for the price of two.",
+    "cta": "See the list",
+    "secondary": "Book a tasting",
+    "scroll": "Down",
+    "photoAlt": "A whisky glass on a dark wooden bar"
+  },
+  "lede": {
+    "title": "You can order a quarter of anything open.",
+    "body": "Every bottle on the back bar is available in 25 ml pours. The list is printed weekly and says what is open, what is nearly gone, and what we think is worth the money this month. Nobody will tell you how to drink it.",
+    "meta": [
+      {
+        "label": "Bottles",
+        "value": "140"
+      },
+      {
+        "label": "Open now",
+        "value": "40"
+      },
+      {
+        "label": "Measure",
+        "value": "25 ml"
+      },
+      {
+        "label": "Seats",
+        "value": "26"
+      }
+    ]
+  },
+  "rows": {
+    "eyebrow": "The list",
+    "title": "How it is organised",
+    "items": [
+      {
+        "n": "01",
+        "title": "By region, then by age",
+        "body": "Speyside, Islay, Highland, Campbeltown, Ireland, Japan. Within a region the list runs youngest to oldest, with the price per 25 ml beside it.",
+        "photoAlt": "Whisky bottles lined up on a back bar"
+      },
+      {
+        "n": "02",
+        "title": "Forty open, restocked weekly",
+        "body": "A bottle is opened when a customer asks for it, and stays open until it is finished. The list marks the last three pours of anything.",
+        "photoAlt": "A bottle being opened behind a bar"
+      },
+      {
+        "n": "03",
+        "title": "A flight of six for the price of two",
+        "body": "Pick any six open bottles in 25 ml pours. It is the fastest way to find what you actually like rather than what is advertised.",
+        "photoAlt": "Six small whisky glasses in a row"
+      },
+      {
+        "n": "04",
+        "title": "Water, always, and no advice",
+        "body": "A jug of room-temperature water comes with every pour. Ice is available and nobody will look at you for asking.",
+        "photoAlt": "A jug of water beside a whisky glass"
+      }
+    ]
+  },
+  "stats": {
+    "items": [
+      {
+        "value": "140",
+        "label": "Bottles on the list"
+      },
+      {
+        "value": "40",
+        "label": "Open tonight"
+      },
+      {
+        "value": "25 ml",
+        "label": "Every pour"
+      },
+      {
+        "value": "26",
+        "label": "Seats, no standing"
+      }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "The bar",
+    "title": "One room, low light, no music after ten",
+    "items": [
+      {
+        "caption": "The back bar"
+      },
+      {
+        "caption": "Last three pours"
+      },
+      {
+        "caption": "The corner table"
+      },
+      {
+        "caption": "Tasting night"
+      }
+    ]
+  },
+  "quote": {
+    "text": "I found three bottles I would never have bought a full measure of. That is the whole point of a 25 ml pour.",
+    "attribution": "Tarek Mansour",
+    "role": "Regular since 2024"
+  },
+  "cta": {
+    "eyebrow": "Tastings",
+    "title": "Six pours, ninety minutes, eight people",
+    "body": "A tasting runs through six whiskies around one theme, with the bottles on the table and no lecture longer than two minutes.",
+    "bullets": [
+      "EGP 1,400 per person",
+      "Eight people, one table",
+      "Six 25 ml pours"
+    ],
+    "note": "Thursdays at 19:00. Book a week ahead."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email or phone",
+    "message": "Which night, and how many",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Thursday, two people",
+    "submit": "Book a tasting",
+    "success": "Booked. We confirm by phone and hold the seats for 20 minutes.",
+    "error": "Check the name and contact, then send again."
+  },
+  "footer": {
+    "blurb": "The Pour is a 26-seat whisky bar in Zamalek with 140 bottles, 40 open at a time, poured in 25 ml measures.",
+    "columns": [
+      {
+        "title": "The bar",
+        "links": [
+          "The list",
+          "Tastings",
+          "Private hire",
+          "Gift card"
+        ]
+      },
+      {
+        "title": "Visit",
+        "links": [
+          "Zamalek",
+          "Hours",
+          "House rules",
+          "Access"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "Book",
+          "Email",
+          "Instagram"
+        ]
+      }
+    ],
+    "copyright": "© 2026 The Pour, Cairo",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "THE POUR — One hundred and forty bottles, no cocktail menu.",
+    "description": ""
+  }
+}
